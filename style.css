@@ -1,0 +1,145 @@
+body{
+    margin:0;
+    font-family:system-ui, Arial;
+    background:linear-gradient(135deg,#0f1220,#1e1e2f);
+    color:white;
+}
+
+/* MENU */
+
+.menu{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.menu button{
+    padding:15px 25px;
+    font-size:16px;
+    border:none;
+    border-radius:12px;
+    background:#3c74ff;
+    color:white;
+    cursor:pointer;
+}
+
+/* APP */
+
+.hidden{display:none;}
+
+.container{
+    width:90%;
+    max-width:900px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    margin-top:20px;
+}
+
+#chat{
+    height:60vh;
+    overflow-y:auto;
+    background:rgba(255,255,255,0.05);
+    border-radius:20px;
+    padding:15px;
+}
+
+.user,.ai{
+    padding:12px;
+    margin:6px 0;
+    border-radius:16px;
+    max-width:75%;
+}
+
+.user{
+    background:#3c74ff;
+    margin-left:auto;
+}
+
+.ai{
+    background:rgba(255,255,255,0.08);
+}
+
+.bottom{
+    display:flex;
+    gap:10px;
+    margin-top:10px;
+}
+
+#msg{
+    flex:1;
+    padding:14px;
+    border-radius:12px;
+    border:none;
+    background:rgba(255,255,255,0.05);
+    color:white;
+}
+
+button{
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    background:#3c74ff;
+    color:white;
+    cursor:pointer;
+}
+
+/* SETTINGS */
+
+#settings{
+    display:none;
+    margin-top:15px;
+    background:rgba(255,255,255,0.05);
+    padding:15px;
+    border-radius:15px;
+}
+
+#memoryList{
+    font-size:14px;
+}
+
+/* =========================
+   PHONE OPTIMISATION
+========================= */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 95%;
+        margin-top: 10px;
+    }
+
+    #chat {
+        height: 65vh;
+        padding: 10px;
+        border-radius: 14px;
+    }
+
+    .user, .ai {
+        max-width: 85%;
+        font-size: 15px;
+    }
+
+    .bottom {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    #msg {
+        width: 100%;
+        font-size: 16px;
+        padding: 14px;
+    }
+
+    button {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}

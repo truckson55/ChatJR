@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<meta name="theme-color"
+content="#3c74ff">
+
+<title>Chat JR V4</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="manifest"
+href="manifest.json">
+
+</head>
+
+
+<body>
+
+
+
+<!-- ========================= -->
+<!-- MAIN MENU -->
+<!-- ========================= -->
+
+<div id="menu" class="menu">
+
+    <h1>🤖 Chat JR</h1>
+
+    <p>Your personal AI assistant</p>
+
+
+    <button onclick="startChat()">
+
+        Start Chatting
+
+    </button>
+
+</div>
+
+
+
+
+
+<!-- ========================= -->
+<!-- CHAT APP -->
+<!-- ========================= -->
+
+<div id="app" class="container hidden">
+
+
+
+<h1>Chat JR</h1>
+
+
+
+<div id="chat"></div>
+
+
+
+
+<div class="bottom">
+
+<input
+id="msg"
+
+placeholder="Message Chat JR..."
+
+autocomplete="off">
+
+
+<button onclick="talk()">
+
+Send
+
+</button>
+
+
+</div>
+
+
+
+
+<br>
+
+
+
+
+<button onclick="toggleSettings()">
+
+⚙ Settings
+
+</button>
+
+
+
+
+
+
+<!-- ========================= -->
+<!-- SETTINGS -->
+<!-- ========================= -->
+
+
+<div id="settings">
+
+
+<h2>🧠 Memory Editor</h2>
+
+
+
+<input
+
+id="memKey"
+
+placeholder="Trigger word"
+
+>
+
+
+
+<textarea
+
+id="memValues"
+
+placeholder="Responses separated by |"
+
+></textarea>
+
+
+
+<br>
+
+
+
+<button onclick="saveMemory()">
+
+Save Memory
+
+</button>
+
+
+
+<button onclick="refreshMemoryList()">
+
+Refresh
+
+</button>
+
+
+
+<button onclick="clearMemory()">
+
+Clear All
+
+</button>
+
+
+
+
+<hr>
+
+
+
+<div id="memoryList"></div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<script src="script.js"></script>
+
+
+
+
+<!-- ========================= -->
+<!-- PWA -->
+<!-- ========================= -->
+
+
+<script>
+
+if ("serviceWorker" in navigator) {
+
+navigator.serviceWorker.register("sw.js")
+
+.then(() => {
+
+console.log("Service Worker Registered");
+
+})
+
+.catch(err => {
+
+console.log(err);
+
+});
+
+}
+
+
+</script>
+
+
+
+</body>
+
+</html>
